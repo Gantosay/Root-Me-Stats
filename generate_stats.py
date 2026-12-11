@@ -21,7 +21,14 @@ def get_rootme_data():
     response = requests.get(url, cookies=cookies)
     if response.status_code != 200:
         raise Exception(f"Failed to fetch data from Root-Me API. Status Code: {response.status_code}")
-    return response.json()
+    
+    # --- این چهار خط رو اینجا اضافه کن ---
+    data = response.json()
+    print("TOP KEYS:", list(data.keys()))
+    if "validations" in data and len(data["validations"]) > 0:
+        print("VALIDATION SAMPLE:", data["validations"][0])
+    return data
+
 
 def create_stats_card(data):
     username = data.get("nom", "Hacker")
