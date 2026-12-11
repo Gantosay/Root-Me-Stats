@@ -33,6 +33,6 @@ jobs:
         run: |
           git config --global user.name "GitHub Action"
           git config --global user.email "action@github.com"
-          git add card.png radar.png
+          git add card.png radar.png bars.png
           git commit -m "Update Root-Me stats [skip ci]" || exit 0
           git push
