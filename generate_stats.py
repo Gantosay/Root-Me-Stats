@@ -15,7 +15,8 @@ CYBER_BLUE = "#00F0FF"     # Cyber Cyan Blue
 TEXT_COLOR = "#E5E7EB"     # Clean Light Gray Text
 
 def get_rootme_data():
-    url = f"https://root-me.org{USER_ID}"
+    base_api = "https://root-me.org"
+    url = f"{base_api}{USER_ID}"
     cookies = {"api_key": API_KEY}
     response = requests.get(url, cookies=cookies)
     if response.status_code != 200:
