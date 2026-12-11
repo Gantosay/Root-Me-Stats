@@ -17,7 +17,6 @@ TEXT_COLOR = "#E5E7EB"     # Clean Light Gray Text
 def get_rootme_data():
     host = "api.www." + "root-me.org"
     url = "https://" + host + "/auteurs/" + str(USER_ID)
-    url = f"{base_api}{USER_ID}"
     cookies = {"api_key": API_KEY}
     response = requests.get(url, cookies=cookies)
     if response.status_code != 200:
