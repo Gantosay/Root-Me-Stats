@@ -41,11 +41,15 @@ def get_rootme_data():
 
 def get_category_stats(data):
     solved_counts = {info[0]: 0 for info in RUBRIQUE_MAP.values()}
+    unknown_ids = {}
     for val in data.get("validations", []):
         rub_id = str(val.get("id_rubrique", ""))
         if rub_id in RUBRIQUE_MAP:
             cat_name = RUBRIQUE_MAP[rub_id][0]
             solved_counts[cat_name] += 1
+        else:
+            unknown_ids[rub_id] = val.get("titre", "")
+    print("UNKNOWN CATEGORY IDS:", unknown_ids)
     return solved_counts
 
 def create_stats_card(data):
@@ -102,7 +106,6 @@ def create_radar_chart(solved_counts):
     plt.close()
 
 def create_progress_bars(solved_counts):
-    # Sort categories by solved count descending
     items = []
     for rub_id, (name, total) in RUBRIQUE_MAP.items():
         solved = solved_counts[name]
@@ -110,7 +113,7 @@ def create_progress_bars(solved_counts):
         items.append((name, solved, total, pct))
     
     items.sort(key=lambda x: (x[3], x[1]), reverse=True)
-    items.reverse() # Top item at the top of horizontal chart
+    items.reverse()
 
     names = [x[0] for x in items]
     solved_list = [x[1] for x in items]
@@ -122,14 +125,10 @@ def create_progress_bars(solved_counts):
 
     y_pos = np.arange(len(names))
 
-    # Background track bars (100%)
     ax.barh(y_pos, [100] * len(names), color=TRACK_COLOR, edgecolor=GRID_COLOR, height=0.58)
-
-    # Foreground neon progress bars (alternating Neon Green & Cyber Blue)
     bar_colors = [NEON_GREEN if i % 2 == 0 else CYBER_BLUE for i in range(len(names))]
     ax.barh(y_pos, pcts, color=bar_colors, height=0.58, alpha=0.9)
 
-    # Add labels & stats on the right side
     ax.set_yticks(y_pos)
     ax.set_yticklabels(names, color=TEXT_COLOR, fontsize=10.5, fontweight="bold", family="monospace")
     ax.set_xlim(0, 128)
@@ -154,4 +153,5 @@ if __name__ == "__main__":
     create_radar_chart(stats)
     create_progress_bars(stats)
     print("All hacker charts generated successfully!")
+
 
