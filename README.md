@@ -14,6 +14,10 @@
 
 <br><br>
 
+<img src="./bars.png" alt="Root-Me Category Progress Bars" width="750" />
+
+<br><br>
+
 <sub>🔄 Automatically updated every 24 hours via GitHub Actions & Root-Me API</sub>
 
 </div>
