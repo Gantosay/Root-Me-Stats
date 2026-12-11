@@ -1,20 +1,20 @@
 <div align="center">
 
-# 🛡️ Root-Me Hacking Profile & Stats
+# 🛡️ Root-Me Cyber HUD Dashboard
 
-*Automated live statistics and skill matrix from my ethical hacking journey on Root-Me.*
+*Live tactical statistics and exploitation matrix automatically synced from Root-Me.*
 
 <br>
 
-<img src="./card.png" alt="Root-Me Terminal Stats" width="750" />
+<img src="./card.svg" alt="Root-Me Cyber HUD Card" width="800" />
 
 <br><br>
 
-<img src="./radar.png" alt="Root-Me Skill Radar Chart" width="520" />
+<img src="./radar.svg" alt="Root-Me Tactical Skill Radar" width="620" />
 
 <br><br>
 
-<img src="./bars.png" alt="Root-Me Category Progress Bars" width="750" />
+<img src="./bars.svg" alt="Root-Me Domain Exploitation Matrix" width="800" />
 
 <br><br>
 
