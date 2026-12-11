@@ -2,6 +2,7 @@ import os
 import requests
 import numpy as np
 import matplotlib.pyplot as plt
+from collections import Counter
 
 # Fetch credentials from GitHub Secrets
 API_KEY = os.environ.get("ROOTME_API_KEY")
@@ -26,8 +27,8 @@ RUBRIQUE_MAP = {
     "69": ("Cracking", 70),
     "17": ("Programming", 29),
     "208": ("Forensic", 48),
-    "70": ("App - System", 93),
-    "19": ("Realist", 62)
+    "203": ("App - System", 93),
+    "70": ("Realist", 62)
 }
 
 def get_rootme_data():
@@ -41,15 +42,21 @@ def get_rootme_data():
 
 def get_category_stats(data):
     solved_counts = {info[0]: 0 for info in RUBRIQUE_MAP.values()}
-    unknown_ids = {}
+    raw_counts = Counter()
+    samples = {}
+
     for val in data.get("validations", []):
         rub_id = str(val.get("id_rubrique", ""))
+        raw_counts[rub_id] += 1
+        samples[rub_id] = val.get("titre", "")
         if rub_id in RUBRIQUE_MAP:
             cat_name = RUBRIQUE_MAP[rub_id][0]
             solved_counts[cat_name] += 1
-        else:
-            unknown_ids[rub_id] = val.get("titre", "")
-    print("UNKNOWN CATEGORY IDS:", unknown_ids)
+
+    print("--- CATEGORY ID BREAKDOWN ---")
+    for rid, cnt in raw_counts.most_common():
+        print(f"ID: {rid} -> Count: {cnt} (Sample: {samples[rid]})")
+
     return solved_counts
 
 def create_stats_card(data):
