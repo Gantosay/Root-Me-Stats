@@ -45,24 +45,24 @@
   <g transform="translate(26, 68)">
     <polygon points="0,0 175,0 185,10 185,112 0,112" fill="#091526" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.6"/>
     <text x="14" y="24" fill="#64748b" font-family="monospace" font-size="11" font-weight="bold">// TOTAL SCORE</text>
-    <text x="14" y="68" fill="#00f0ff" font-family="monospace" font-size="28" font-weight="bold" filter="url(#neon-cyan)">18225</text>
+    <text x="14" y="68" fill="#00f0ff" font-family="monospace" font-size="28" font-weight="bold" filter="url(#neon-cyan)">18475</text>
     <text x="14" y="96" fill="#00ff41" font-family="monospace" font-size="11">PTS ACCUMULATED</text>
     <g transform="translate(201, 0)">
       <polygon points="0,0 175,0 185,10 185,112 0,112" fill="#091526" stroke="#00ff41" stroke-width="1" stroke-opacity="0.6"/>
       <text x="14" y="24" fill="#64748b" font-family="monospace" font-size="11" font-weight="bold">// GLOBAL RANK</text>
-      <text x="14" y="68" fill="#00ff41" font-family="monospace" font-size="28" font-weight="bold" filter="url(#neon-green)">#59</text>
+      <text x="14" y="68" fill="#00ff41" font-family="monospace" font-size="28" font-weight="bold" filter="url(#neon-green)">#53</text>
       <text x="14" y="96" fill="#00f0ff" font-family="monospace" font-size="11">WORLDWIDE POSITION</text>
     </g>
     <g transform="translate(402, 0)">
       <polygon points="0,0 175,0 185,10 185,112 0,112" fill="#091526" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.6"/>
       <text x="14" y="24" fill="#64748b" font-family="monospace" font-size="11" font-weight="bold">// CHALLENGES</text>
-      <text x="14" y="68" fill="#e2e8f0" font-family="monospace" font-size="28" font-weight="bold">506<tspan font-size="16" fill="#64748b">/608</tspan></text>
+      <text x="14" y="68" fill="#e2e8f0" font-family="monospace" font-size="28" font-weight="bold">509<tspan font-size="16" fill="#64748b">/608</tspan></text>
       <text x="14" y="96" fill="#00ff41" font-family="monospace" font-size="11">FLAGS CAPTURED</text>
     </g>
     <g transform="translate(603, 0)">
       <polygon points="0,0 175,0 185,10 185,112 0,112" fill="#091526" stroke="#00ff41" stroke-width="1" stroke-opacity="0.6"/>
       <text x="14" y="24" fill="#64748b" font-family="monospace" font-size="11" font-weight="bold">// COMPLETION</text>
-      <text x="14" y="68" fill="#00f0ff" font-family="monospace" font-size="28" font-weight="bold" filter="url(#neon-cyan)">83.2%</text>
+      <text x="14" y="68" fill="#00f0ff" font-family="monospace" font-size="28" font-weight="bold" filter="url(#neon-cyan)">83.7%</text>
       <text x="14" y="96" fill="#00ff41" font-family="monospace" font-size="11">SYSTEM BREACHED</text>
     </g>
   </g>
