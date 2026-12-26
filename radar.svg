@@ -179,7 +179,7 @@
 <line x1="340" y1="320" x2="162.6" y2="239.0" stroke="#122b45" stroke-width="1"/>
 <line x1="340" y1="320" x2="234.6" y2="156.0" stroke="#122b45" stroke-width="1"/>
 
-  <polygon points="340.0,125.0 442.4,160.6 517.4,239.0 500.8,343.1 487.4,447.7 394.9,507.1 286.6,501.8 202.8,438.9 179.2,343.1 240.8,274.7 283.9,232.7" fill="url(#radar-fill)" stroke="#00ff41" stroke-width="2.2" filter="url(#neon-green)"/>
+  <polygon points="340.0,125.0 442.4,160.6 517.4,239.0 500.8,343.1 487.4,447.7 394.9,507.1 286.6,501.8 202.8,438.9 171.1,344.3 238.9,273.8 283.9,232.7" fill="url(#radar-fill)" stroke="#00ff41" stroke-width="2.2" filter="url(#neon-green)"/>
   <circle cx="340.0" cy="125.0" r="4" fill="#00f0ff" stroke="#060c14" stroke-width="1.5" filter="url(#neon-cyan)"/>
 <circle cx="442.4" cy="160.6" r="4" fill="#00f0ff" stroke="#060c14" stroke-width="1.5" filter="url(#neon-cyan)"/>
 <circle cx="517.4" cy="239.0" r="4" fill="#00f0ff" stroke="#060c14" stroke-width="1.5" filter="url(#neon-cyan)"/>
@@ -188,8 +188,8 @@
 <circle cx="394.9" cy="507.1" r="4" fill="#00f0ff" stroke="#060c14" stroke-width="1.5" filter="url(#neon-cyan)"/>
 <circle cx="286.6" cy="501.8" r="4" fill="#00f0ff" stroke="#060c14" stroke-width="1.5" filter="url(#neon-cyan)"/>
 <circle cx="202.8" cy="438.9" r="4" fill="#00f0ff" stroke="#060c14" stroke-width="1.5" filter="url(#neon-cyan)"/>
-<circle cx="179.2" cy="343.1" r="4" fill="#00f0ff" stroke="#060c14" stroke-width="1.5" filter="url(#neon-cyan)"/>
-<circle cx="240.8" cy="274.7" r="4" fill="#00f0ff" stroke="#060c14" stroke-width="1.5" filter="url(#neon-cyan)"/>
+<circle cx="171.1" cy="344.3" r="4" fill="#00f0ff" stroke="#060c14" stroke-width="1.5" filter="url(#neon-cyan)"/>
+<circle cx="238.9" cy="273.8" r="4" fill="#00f0ff" stroke="#060c14" stroke-width="1.5" filter="url(#neon-cyan)"/>
 <circle cx="283.9" cy="232.7" r="4" fill="#00f0ff" stroke="#060c14" stroke-width="1.5" filter="url(#neon-cyan)"/>
 
   <text x="340.0" y="83.0" fill="#e2e8f0" font-family="monospace" font-size="11.5" font-weight="bold" text-anchor="middle">Web - Server</text>
@@ -209,9 +209,9 @@
 <text x="156.4" y="475.2" fill="#e2e8f0" font-family="monospace" font-size="11.5" font-weight="bold" text-anchor="end">Programming</text>
 <text x="156.4" y="489.2" fill="#00ff41" font-family="monospace" font-size="10.5" text-anchor="end">(93%)</text>
 <text x="99.5" y="353.7" fill="#e2e8f0" font-family="monospace" font-size="11.5" font-weight="bold" text-anchor="end">Forensic</text>
-<text x="99.5" y="367.7" fill="#00ff41" font-family="monospace" font-size="10.5" text-anchor="end">(83%)</text>
+<text x="99.5" y="367.7" fill="#00ff41" font-family="monospace" font-size="10.5" text-anchor="end">(88%)</text>
 <text x="119.0" y="221.5" fill="#e2e8f0" font-family="monospace" font-size="11.5" font-weight="bold" text-anchor="end">App - System</text>
-<text x="119.0" y="235.5" fill="#00ff41" font-family="monospace" font-size="10.5" text-anchor="end">(56%)</text>
+<text x="119.0" y="235.5" fill="#00ff41" font-family="monospace" font-size="10.5" text-anchor="end">(57%)</text>
 <text x="208.6" y="120.6" fill="#e2e8f0" font-family="monospace" font-size="11.5" font-weight="bold" text-anchor="end">Realist</text>
 <text x="208.6" y="134.6" fill="#00ff41" font-family="monospace" font-size="10.5" text-anchor="end">(53%)</text>
 
