@@ -3,6 +3,7 @@ import math
 import html
 import operator
 import requests
+import time
 
 # Fetch credentials from GitHub Secrets
 API_KEY = os.environ.get("ROOTME_API_KEY")
@@ -64,10 +65,21 @@ def get_rootme_data():
     host = "api.www." + "root-me.org"
     url = "https://" + host + "/auteurs/" + str(USER_ID)
     cookies = {"api_key": API_KEY}
-    response = requests.get(url, cookies=cookies, timeout=15)
-    if response.status_code != 200:
+    headers = {"User-Agent": "RootMe-Stats-Dashboard/1.0"}
+
+    for attempt in range(3):
+        response = requests.get(url, cookies=cookies, headers=headers, timeout=15)
+        if response.status_code == 200:
+            return response.json()
+        if response.status_code == 429:
+            wait_time = (attempt + 1) * 15
+            print(f"Rate limited (429). Waiting {wait_time}s before retry...")
+            time.sleep(wait_time)
+            continue
         raise Exception(f"Failed to fetch data from Root-Me API. Status Code: {response.status_code}")
-    return response.json()
+
+    raise Exception("Failed to fetch data after 3 retries due to Rate Limit (429).")
+
 
 def get_category_stats(data):
     solved_counts = {name: 0 for name, total in RUBRIQUE_MAP.values()}
