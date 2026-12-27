@@ -2,7 +2,7 @@ name: Update Root-Me Hacker Stats
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '37 3 * * *'
   workflow_dispatch:
 
 permissions:
