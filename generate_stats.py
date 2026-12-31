@@ -5,13 +5,13 @@ import operator
 import requests
 import time
 
-# Fetch credentials from GitHub Secrets
+
 API_KEY = os.environ.get("ROOTME_API_KEY")
 USER_ID = os.environ.get("ROOTME_USER_ID")
 
 SVG_NS = "http://www.w3." + "org/2000/svg"
 
-# All 11 Root-Me Categories (Verified IDs: (English Name, Approx Total))
+
 RUBRIQUE_MAP = {
     "68": ("Web - Server", 97),
     "182": ("Network", 35),
